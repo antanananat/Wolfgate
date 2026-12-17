@@ -73,10 +73,15 @@
     - state: omnilaser-green
       shader: unshaded
   - type: Projectile
+    # WOLFGATE START: Give Lawbringer Execute mixed piercing and heat damage with 5% armour penetration
+    armorPenetration: 0.05
     damage:
       types:
-        Heat: 20 #fuck parity. Mono 15 -> 20
-        Radiation: 5 # Mono
+        # Heat: 20 #fuck parity. Mono 15 -> 20
+        # Radiation: 5 # Mono
+        Piercing: 19
+        Heat: 7
+    # WOLFGATE END
 
 - type: entity
   id: BulletHotshot
